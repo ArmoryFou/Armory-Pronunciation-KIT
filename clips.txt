@@ -1,0 +1,4 @@
+video|youtube_id|url|titulo_opcional
+clip|youtube_id|inicio|fin|archivo_salida|texto
+
+<<<<<< EL TEXTO DE ARRIBA ES DE EJEMPLO, BORRA TODO CUANDO LO VAYAS A USAR >>>>>>

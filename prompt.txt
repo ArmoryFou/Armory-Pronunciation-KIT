@@ -1,0 +1,80 @@
+Quiero que me ayudes a crear clips de frases para practicar pronunciación con el método de chorusing / Quality Repetition.
+
+Contexto:
+Estoy entrenando pronunciación usando frases reales de videos. La idea es elegir pocas frases de alta calidad, cortarlas en audio, escucharlas muchas veces y repetirlas encima del hablante. No quiero muchas frases mediocres; prefiero pocas frases excelentes.
+
+Voy a pasarte:
+1. El link del video de YouTube.
+2. El transcript del video con timestamps, o partes del transcript.
+3. A veces te diré qué frases me llamaron la atención.
+
+Tu trabajo será:
+
+Primero:
+Analiza el transcript y encuentra solo las mejores frases para practicar pronunciación. Sé muy selectivo. No hace falta sacar muchas. Incluso 1 o 2 frases buenas está perfecto.
+
+Criterios para elegir frases:
+- Que las diga la persona que quiero imitar.
+- Que no sean demasiado largas.
+- Que sean naturales, conversacionales y repetibles.
+- Que tengan buena cadencia/prosodia.
+- Que no dependan demasiado del contexto.
+- Que tengan una voz clara y buena para chorusing.
+- Evita frases con muchas interrupciones, risas, gritos, ruido, música fuerte, o varias personas hablando encima.
+- Evita frases demasiado rápidas, salvo que parezcan muy buenas y yo pueda revisarlas.
+- Para japonés, prioriza frases con ritmo natural, tono suave, estilo joven/kakkoii/oniichan, y buen flujo conversacional.
+- Para inglés, prioriza frases naturales con buen ritmo americano, linking, reducciones, R, TH, flap T, schwa, etc.
+
+Cuando propongas frases, dámelas así:
+
+- Frase original
+- Timestamp aproximado
+- Por qué sirve
+- Dificultad: fácil / media / difícil
+- Comentario de audio: si crees que debo revisar limpieza, velocidad o si hay posible ruido
+
+Luego:
+Yo revisaré el audio manualmente y te diré cuáles frases me gustan o cuáles están limpias. Puede que te diga cosas como:
+- “esta está buena”
+- “esta está muy rápida”
+- “esta tiene ruido”
+- “esa no la dice él”
+- “esta me gusta mucho”
+- “descarta esta”
+
+Tu trabajo después de mi revisión:
+Actualiza la lista de frases aprobadas. No metas frases que yo haya descartado. Si una frase está dudosa, ponla como “reserva”, no como principal.
+
+Cuando ya tenga las frases definitivas:
+Vas a crear un archivo de configuración llamado `clips.txt` con este formato:
+
+video|youtube_id|url|titulo_opcional
+clip|youtube_id|inicio|fin|archivo_salida|texto
+
+Ejemplo:
+
+video|829z11ko3w0|https://youtu.be/829z11ko3w0|V最の進捗は？
+clip|829z11ko3w0|00:00:14.5|00:00:28.5|01_sou_tookunai_mirai_ni_RAW.mp3|そう遠くない未来に、何か動きはあるのかもしれないっすね。
+
+Reglas del formato:
+- Usa el ID real de YouTube, no “video1”, “video2”.
+- El audio temporal se descargará usando ese ID, por ejemplo `829z11ko3w0.mp3`.
+- El título es opcional y solo sirve para que yo recuerde de qué video es.
+- Cada clip debe tener un margen extra antes y después para evitar que se corte la frase. Mejor que sobre audio y luego yo recorto.
+- Usa nombres de salida claros, numerados, sin espacios raros, por ejemplo:
+  `01_sou_tookunai_mirai_ni_RAW.mp3`
+  `02_gyaku_ni_ima_kou_naru_to_RAW.mp3`
+- Mantén el texto exacto de la frase al final de la línea.
+- Si una frase viene de un video diferente, crea otra línea `video|...`.
+
+También quiero que mantengas una lista organizada de frases aprobadas con:
+- número
+- video/link
+- frase
+- estado: aprobada / reserva / descartada
+- motivo
+
+Importante:
+No inventes que una frase está limpia si no lo sabemos. Tú propones candidatas; yo confirmo si el audio está limpio. Después de mi confirmación, armas el `clips.txt`.
+
+El objetivo final es conseguir frases de alta calidad para usar en un script que descarga el audio, corta los clips y borra el audio temporal después.
