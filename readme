@@ -1,20 +1,18 @@
-# Armory Pronunciation KIT
+# Pronunciation Clip Cutter
 
 Sistema para cortar frases de videos de YouTube y usarlas para practicar pronunciación con chorusing.
 
 ## Archivos
 
-```txt
-main.py
-clips.txt
-download.bat
-prompt.txt
-yt-dlp.exe
-```
+- `main.py`
+- `clips.txt`
+- `download.bat`
+- `prompt.txt`
+- `yt-dlp.exe`
 
-También necesitas `ffmpeg` instalado.
+También necesitas tener `ffmpeg` instalado.
 
-## `prompt.txt`
+## prompt.txt
 
 Tiene el prompt para usar en ChatGPT.
 
@@ -26,30 +24,25 @@ Flujo:
 4. Revisar si el audio está limpio.
 5. ChatGPT genera las líneas para `clips.txt`.
 
-## `clips.txt`
+## clips.txt
 
 Formato:
 
-```txt
-video|youtube_id|url|titulo_opcional
-clip|youtube_id|inicio|fin|archivo_salida|texto
-```
+`video|youtube_id|url|titulo_opcional`
+
+`clip|youtube_id|inicio|fin|archivo_salida|texto`
 
 Ejemplo:
 
-```txt
-video|S3u7gQhrWZo|https://youtu.be/S3u7gQhrWZo|Pokemon Emerald
+`video|S3u7gQhrWZo|https://youtu.be/S3u7gQhrWZo|Pokemon Emerald`
 
-clip|S3u7gQhrWZo|00:00:23.0|00:00:30.0|01_phrase_RAW.mp3|I've been thinking a lot about this one.
-```
+`clip|S3u7gQhrWZo|00:00:23.0|00:00:30.0|01_phrase_RAW.mp3|I've been thinking a lot about this one.`
 
 ## Uso
 
 Ejecutar:
 
-```powershell
-python .\main.py
-```
+`python .\main.py`
 
 El script:
 
